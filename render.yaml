@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: discord-guard
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
